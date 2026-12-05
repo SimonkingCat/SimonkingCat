@@ -1,4 +1,4 @@
-### Hi, I'm Junbo Niu (牛俊博) 👋
+### Hi, I'm Junbo Niu 👋
 
 Research Fellow at the School of Materials Science and Engineering, **Nanyang Technological University (NTU)**, Singapore.
 I work on **AI for materials discovery**, battery materials, and multiscale modeling, and in my spare time I stream games on Bilibili.
