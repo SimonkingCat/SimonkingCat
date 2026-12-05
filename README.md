@@ -1,31 +1,37 @@
-### Hi, I'm Junbo Niu 👋
+## 你好，我是 Junbo Niu 👋
 
-Research Fellow at the School of Materials Science and Engineering, **Nanyang Technological University (NTU)**, Singapore.
-I work on **AI for materials discovery**, battery materials, and multiscale modeling, and in my spare time I stream games on Bilibili.
+> 白天和材料打交道，晚上在 B 站打《影之刃零》。
 
-新加坡南洋理工大学材料学院研究员，做 AI 驱动的材料发现、电池材料和多尺度模拟；业余在 B 站直播《影之刃零》。
+<table>
+<tr>
+<td width="50%" valign="top">
 
-🌐 Homepage: [simonkingcat.github.io](https://simonkingcat.github.io/) ·
-🎓 [Google Scholar](https://scholar.google.com/citations?user=FhTkiQkAAAAJ&hl=en) ·
-🆔 [ORCID](https://orcid.org/0000-0002-2135-6853) ·
-📺 [Bilibili Live](https://live.bilibili.com/2571260)
+### 🔬 科研
 
----
+新加坡南洋理工大学（NTU）材料学院研究员。
 
-#### 🔬 Research · 科研
+用 **AI + 计算模拟** 找新的能源材料：钠硫电池、柔性热电材料、机器学习势函数、第一性原理计算。
 
-| Project | Paper |
-| --- | --- |
-| [Bi2Te3-deepmd-workflow](https://github.com/SimonkingCat/Bi2Te3-deepmd-workflow): DeepMD potential and LAMMPS workflow for flexible Bi₂Te₃ thermoelectrics | *Nature Communications* 2026 · [DOI](https://doi.org/10.1038/s41467-026-77574-1) |
-| [vein-structure-dnn](https://github.com/SimonkingCat/vein-structure-dnn): CNN + MLP recognition and prediction of vein-like structures in nitrided steel | *Advanced Intelligent Systems* 2024 · [DOI](https://doi.org/10.1002/aisy.202400260) |
+- [Bi₂Te₃ 柔性热电](https://github.com/SimonkingCat/Bi2Te3-deepmd-workflow) · *Nat. Commun.* 2026
+- [钢中脉状组织识别](https://github.com/SimonkingCat/vein-structure-dnn) · *Adv. Intell. Syst.* 2024
 
-Interests: AI for materials · solid-state Na-S batteries · machine-learning interatomic potentials · DFT · scientific data workflows
+[个人学术主页 →](https://simonkingcat.github.io/)
 
-#### 🎮 Beyond the lab · 实验室之外
+</td>
+<td width="50%" valign="top">
 
-- **Bilibili live streaming**: *Phantom Blade Zero* (影之刃零).
-- **Side projects**: tagged [`side-project`](https://github.com/SimonkingCat?tab=repositories&q=topic%3Aside-project), coming soon.
+### 🎮 生活
 
----
+- B 站直播《影之刃零》
+  直播间 [2571260](https://live.bilibili.com/2571260)
+- 个人小项目陆续放上来，标签 `side-project`
 
-📫 Contact: see my [homepage](https://simonkingcat.github.io/).
+### 📫 找到我
+
+[Google Scholar](https://scholar.google.com/citations?user=FhTkiQkAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-2135-6853) · [B 站直播](https://live.bilibili.com/2571260)
+
+</td>
+</tr>
+</table>
+
+<sub>Materials scientist at NTU Singapore working on AI for materials discovery. I also stream games on Bilibili.</sub>
