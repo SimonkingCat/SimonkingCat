@@ -26,10 +26,10 @@ Research Fellow at **NTU MSE**. I combine machine learning, interatomic potentia
 
 | Project | Paper |
 | --- | --- |
-| 🔥 [**Bi2Te3-deepmd-workflow**](https://github.com/SimonkingCat/Bi2Te3-deepmd-workflow)<br>Machine-learning potential and MD workflow for flexible Bi₂Te₃ thermoelectrics | [![Nat Commun 2026](https://img.shields.io/badge/Nature%20Communications-2026-c0392b)](https://doi.org/10.1038/s41467-026-77574-1) |
+| 🔥 [**Bi2Te3-deepmd-workflow**](https://github.com/SimonkingCat/Bi2Te3-deepmd-workflow)<br>Machine-learning potential and MD workflow for flexible Bi₂Te₃ thermoelectrics (corresponding author) | [![Nat Commun 2026](https://img.shields.io/badge/Nature%20Communications-2026-c0392b)](https://doi.org/10.1038/s41467-026-77574-1) |
 | 🧠 [**vein-structure-dnn**](https://github.com/SimonkingCat/vein-structure-dnn)<br>CNN + MLP recognition and prediction of vein-like structures in nitrided steel | [![Adv Intell Syst 2024](https://img.shields.io/badge/Adv.%20Intell.%20Syst.-2024-1f6feb)](https://doi.org/10.1002/aisy.202400260) |
 
-**More papers:** 12 journal articles in batteries, thermoelectrics, surface engineering and materials informatics, including *Nature Communications*, *Advanced Functional Materials*, *Chemical Science* and *Materials & Design*. [Full list →](https://simonkingcat.github.io/publications.html)
+**More papers:** 17 journal articles in batteries, thermoelectrics, surface engineering and materials informatics, including *Nature Communications*, *Advanced Functional Materials*, *Chemical Science* and *Materials & Design*. [Full list →](https://simonkingcat.github.io/publications.html)
 
 ### 🎮 Beyond the lab
 
