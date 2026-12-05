@@ -1,31 +1,35 @@
-### Hi, I'm Junbo Niu 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Junbo%20Niu&fontColor=ffffff&fontSize=48&desc=AI%20for%20Materials%20%C2%B7%20NTU%20Singapore&descAlignY=72" alt="Junbo Niu" />
+</p>
 
-Research Fellow at the School of Materials Science and Engineering, **Nanyang Technological University (NTU)**, Singapore.
-I work on **AI for materials discovery**, battery materials, and multiscale modeling, and in my spare time I stream games on Bilibili.
+<p align="center">
+  <a href="https://simonkingcat.github.io/"><img src="https://img.shields.io/badge/Homepage-simonkingcat.github.io-2c5364?style=for-the-badge" /></a>
+  <a href="https://scholar.google.com/citations?user=FhTkiQkAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
+  <a href="https://orcid.org/0000-0002-2135-6853"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
+  <a href="https://live.bilibili.com/2571260"><img src="https://img.shields.io/badge/Bilibili%20Live-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" /></a>
+</p>
 
-新加坡南洋理工大学材料学院研究员，做 AI 驱动的材料发现、电池材料和多尺度模拟；业余在 B 站直播《影之刃零》。
+### 🧪 What I do
 
-🌐 Homepage: [simonkingcat.github.io](https://simonkingcat.github.io/) ·
-🎓 [Google Scholar](https://scholar.google.com/citations?user=FhTkiQkAAAAJ&hl=en) ·
-🆔 [ORCID](https://orcid.org/0000-0002-2135-6853) ·
-📺 [Bilibili Live](https://live.bilibili.com/2571260)
+Research Fellow at **NTU MSE**. I combine machine learning, interatomic potentials and DFT to discover energy materials, from solid-state Na-S batteries to flexible thermoelectrics.
 
----
+### 🛠️ Toolbox
 
-#### 🔬 Research · 科研
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![DeepMD](https://img.shields.io/badge/DeepMD--kit-1f6feb)
+![LAMMPS](https://img.shields.io/badge/LAMMPS-555555)
+![VASP](https://img.shields.io/badge/VASP-0b7285)
 
-| Project | Paper |
-| --- | --- |
-| [Bi2Te3-deepmd-workflow](https://github.com/SimonkingCat/Bi2Te3-deepmd-workflow): DeepMD potential and LAMMPS workflow for flexible Bi₂Te₃ thermoelectrics | *Nature Communications* 2026 · [DOI](https://doi.org/10.1038/s41467-026-77574-1) |
-| [vein-structure-dnn](https://github.com/SimonkingCat/vein-structure-dnn): CNN + MLP recognition and prediction of vein-like structures in nitrided steel | *Advanced Intelligent Systems* 2024 · [DOI](https://doi.org/10.1002/aisy.202400260) |
+### 📌 Featured research
 
-Interests: AI for materials · solid-state Na-S batteries · machine-learning interatomic potentials · DFT · scientific data workflows
+<p>
+  <a href="https://github.com/SimonkingCat/Bi2Te3-deepmd-workflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SimonkingCat&repo=Bi2Te3-deepmd-workflow&theme=transparent" /></a>
+  <a href="https://github.com/SimonkingCat/vein-structure-dnn"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SimonkingCat&repo=vein-structure-dnn&theme=transparent" /></a>
+</p>
 
-#### 🎮 Beyond the lab · 实验室之外
+### 🎮 Beyond the lab
 
-- **Bilibili live streaming**: *Phantom Blade Zero* (影之刃零).
-- **Side projects**: tagged [`side-project`](https://github.com/SimonkingCat?tab=repositories&q=topic%3Aside-project), coming soon.
+Streaming *Phantom Blade Zero* (影之刃零) on Bilibili, room [2571260](https://live.bilibili.com/2571260).
 
----
-
-📫 Contact: see my [homepage](https://simonkingcat.github.io/).
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=90&section=footer" width="100%" />
