@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Junbo%20Niu&fontColor=ffffff&fontSize=48&desc=AI%20for%20Materials%20%C2%B7%20NTU%20Singapore&descAlignY=72" alt="Junbo Niu" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1e3a5f&height=200&section=header&text=Junbo%20Niu&fontColor=ffffff&fontSize=50&fontAlignY=34&desc=AI%20for%20Materials%20%C2%B7%20NTU%20Singapore&descSize=18&descAlignY=54" alt="Junbo Niu" />
 </p>
 
 <p align="center">
@@ -23,13 +23,13 @@ Research Fellow at **NTU MSE**. I combine machine learning, interatomic potentia
 
 ### 📌 Featured research
 
-<p>
-  <a href="https://github.com/SimonkingCat/Bi2Te3-deepmd-workflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SimonkingCat&repo=Bi2Te3-deepmd-workflow&theme=transparent" /></a>
-  <a href="https://github.com/SimonkingCat/vein-structure-dnn"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SimonkingCat&repo=vein-structure-dnn&theme=transparent" /></a>
-</p>
+| Project | Paper |
+| --- | --- |
+| 🔥 [**Bi2Te3-deepmd-workflow**](https://github.com/SimonkingCat/Bi2Te3-deepmd-workflow)<br>Machine-learning potential and MD workflow for flexible Bi₂Te₃ thermoelectrics | [![Nat Commun 2026](https://img.shields.io/badge/Nature%20Communications-2026-c0392b)](https://doi.org/10.1038/s41467-026-77574-1) |
+| 🧠 [**vein-structure-dnn**](https://github.com/SimonkingCat/vein-structure-dnn)<br>CNN + MLP recognition and prediction of vein-like structures in nitrided steel | [![Adv Intell Syst 2024](https://img.shields.io/badge/Adv.%20Intell.%20Syst.-2024-1f6feb)](https://doi.org/10.1002/aisy.202400260) |
 
 ### 🎮 Beyond the lab
 
 Streaming *Phantom Blade Zero* (影之刃零) on Bilibili, room [2571260](https://live.bilibili.com/2571260).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=90&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1e3a5f&height=90&section=footer" width="100%" />
